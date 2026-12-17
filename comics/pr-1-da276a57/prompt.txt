@@ -1,0 +1,7 @@
+Use case: illustration-story.
+Asset type: a three-panel developer cartoon for 3lkgrove/Voron-Mods PR #1.
+Primary request: an original funny comic about adding README CAD previews for V0.1 solid skirts, V2.4 350 solid skirts, and a 40 mm electronics fan mount, without changing any model geometry. These are digital previews, not photos or fit tests. Warm expressive ink drawings with soft blue and orange color, large legible words, clean gutters. Three horizontal panels in one landscape image.
+Panel 1: A maker faces a wall of identical anonymous gray file icons and says exactly: "Which one is the fan mount?"
+Panel 2: Another maker pins three illustrated catalog cards to the wall. Cards are labeled exactly "V0.1 skirts", "V2.4 skirts", and "40 mm fan mount". Show stylized printer enclosure trim pieces on the first two cards and a fan bracket on the third. They say exactly: "The models stayed put. Their portraits arrived."
+Panel 3: The first maker now points confidently at the fan mount card. A speech bubble says exactly: "Found it. Still have to print it."
+Constraints: A light joke about identifying parts in documentation. Do not depict a printed or installed part, successful fitting, changed CAD, tests, new models, endorsement by the designer, or precise fabricated geometry. Keep the models visually on catalog cards. No logos or watermarks.
